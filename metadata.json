@@ -1,0 +1,7 @@
+{
+  "name": "Skillo - Household Repair Marketplace",
+  "description": "A comprehensive marketplace connecting customers with verified workers for electrical, plumbing, AC repair, and more. Features role-based access for Admins, Customers, and Workers with integrated wallet and AI repair estimates.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
